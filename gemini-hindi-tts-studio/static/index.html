@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hindi AI Voice Over Generator — Gemini 3.1 Flash TTS</title>
+  <link rel="stylesheet" href="/static/fonts/noto-sans-devanagari.css" />
+  <style>
+    :root {
+      --bg: #120b07;
+      --card: #1d120c;
+      --border: #3d2817;
+      --gold: #f5c242;
+      --teal: #5ee0c8;
+      --text: #fff3dc;
+      --muted: #b8a38c;
+      --danger: #ff6b6b;
+      --font-ui: 'Segoe UI', system-ui, -apple-system, 'Noto Sans Devanagari', sans-serif;
+      --font-hindi: 'Noto Sans Devanagari', sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--font-ui);
+      background: radial-gradient(circle at top, #2a180d 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 28px 18px 60px;
+    }
+    h1, h2, h3, nav, header, label, button, select, input, .badge, .subtitle {
+      font-family: var(--font-ui);
+    }
+    textarea, .chunk-text, .hindi-preview {
+      font-family: var(--font-hindi);
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: var(--teal);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 4px;
+    }
+    .badge {
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #22150d;
+    }
+    .badge.ok { border-color: #2f8f6b; color: #7ef2c3; }
+    .badge.err { border-color: #9e3333; color: #ff9c9c; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--gold);
+      font-size: 0.92rem;
+    }
+    textarea, select, input[type="text"], input[type="number"] {
+      width: 100%;
+      background: #140c07;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 0.98rem;
+      font-family: var(--font-ui);
+    }
+    textarea {
+      min-height: 190px;
+      line-height: 1.65;
+      resize: vertical;
+      font-family: var(--font-hindi);
+      font-weight: 500;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 22px;
+      font-size: 1rem;
+      font-weight: 700;
+      font-family: var(--font-ui);
+      transition: transform 0.1s ease, opacity 0.15s ease;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .preview-list {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .preview-chip {
+      background: #140c07;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-family: var(--font-hindi);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      color: var(--text);
+    }
+    button:active { transform: scale(0.98); }
+    button:disabled { opacity: 0.5; cursor: not-allowed; }
+    .btn-primary {
+      background: linear-gradient(135deg, #f5c242, #d9821e);
+      color: #1a0d04;
+    }
+    .btn-secondary {
+      background: #2a1b12;
+      color: var(--teal);
+      border: 1px solid var(--border);
+    }
+    .progress-bar-wrap {
+      width: 100%;
+      height: 12px;
+      background: #110905;
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin: 10px 0;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--teal), var(--gold));
+      transition: width 0.25s ease;
+    }
+    .error-box {
+      background: rgba(180, 40, 40, 0.2);
+      border: 1px solid var(--danger);
+      color: #ffb3b3;
+      padding: 12px 14px;
+      border-radius: 10px;
+      margin-top: 12px;
+      display: none;
+    }
+    .chunk-item {
+      background: #140c07;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-top: 10px;
+    }
+    .chunk-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .chunk-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+      line-height: 1.5;
+    }
+    audio {
+      width: 100%;
+      height: 36px;
+    }
+    a.dl-btn {
+      display: inline-block;
+      text-decoration: none;
+      background: #233834;
+      color: var(--teal);
+      border: 1px solid #3c6960;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    a.dl-btn.main {
+      background: linear-gradient(135deg, #5ee0c8, #36a893);
+      color: #0b1c18;
+      border: none;
+      padding: 10px 18px;
+      font-size: 0.96rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Hindi AI Voice Over Generator</h1>
+        <div class="subtitle">Powered by Google Gemini 3.1 Flash TTS (<code>gemini-3.1-flash-tts-preview</code>)</div>
+      </div>
+      <div id="apiBadge" class="badge">Checking API key...</div>
+    </header>
+
+    <div class="card">
+      <label for="scriptText">Hindi / Sanskrit Script (Paste text or upload .txt below)</label>
+      <textarea id="scriptText" placeholder="यहाँ अपनी हिंदी स्क्रिप्ट पेस्ट करें... जैसे: उसने महादेव से ऐसा वरदान लिया कि जिसे छुएगा, वह राख हो जाएगा।"></textarea>
+
+      <div class="row">
+        <div style="flex: 1; min-width: 240px;">
+          <label for="scriptFile">Or Upload .txt Script File</label>
+          <input type="file" id="scriptFile" accept=".txt" />
+        </div>
+        <button type="button" class="btn-secondary" id="previewBtn">Preview Sentence Chunks</button>
+      </div>
+      <div id="chunkPreviewInfo" class="subtitle" style="margin-top: 8px;"></div>
+      <div id="chunkPreviewList" class="preview-list"></div>
+    </div>
+
+    <div class="card">
+      <div class="grid">
+        <div>
+          <label for="voiceSelect">Narrator Voice</label>
+          <select id="voiceSelect"></select>
+        </div>
+        <div>
+          <label for="styleSelect">Narration Style Preset</label>
+          <select id="styleSelect"></select>
+        </div>
+        <div>
+          <label for="speedInput">Speed (<span id="speedVal">1.00x</span>)</label>
+          <input type="range" id="speedInput" min="0.80" max="1.25" step="0.05" value="1.00" />
+        </div>
+        <div>
+          <label for="maxCharsInput">Max Chunk Size (chars)</label>
+          <input type="number" id="maxCharsInput" min="150" max="1200" value="480" />
+        </div>
+        <div>
+          <label for="pauseMsInput">Pause Between Chunks (ms)</label>
+          <input type="number" id="pauseMsInput" min="0" max="1500" value="350" />
+        </div>
+      </div>
+
+      <div style="margin-top: 14px;">
+        <label for="customStyleInput">Custom Style / Pronunciation Note (Optional)</label>
+        <input type="text" id="customStyleInput" placeholder="Leave blank to use selected preset (deep Indian male mythology narrator, age 35-40)" />
+      </div>
+
+      <div class="row" style="margin-top: 18px;">
+        <button type="button" class="btn-primary" id="generateBtn">Generate Hindi Voiceover (MP3)</button>
+      </div>
+
+      <div id="errorBox" class="error-box"></div>
+
+      <div id="progressSection" style="display: none; margin-top: 18px;">
+        <div id="progressText" style="font-weight: 600; color: var(--teal);">Preparing...</div>
+        <div class="progress-bar-wrap">
+          <div class="progress-bar" id="progressBar"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="resultsCard" class="card" style="display: none;">
+      <div class="chunk-head">
+        <div>
+          <h2 style="margin: 0; color: var(--gold); font-size: 1.2rem;">Generated Voiceover</h2>
+          <div id="summaryMeta" class="subtitle"></div>
+        </div>
+        <a id="downloadCompleteBtn" class="dl-btn main" href="#" download>Download Complete MP3</a>
+      </div>
+      <div style="margin: 12px 0;">
+        <audio id="completeAudioPlayer" controls></audio>
+      </div>
+      <h3 style="margin: 18px 0 8px; font-size: 1rem; color: var(--teal);">Individual Chunks</h3>
+      <div id="chunksList"></div>
+    </div>
+  </div>
+
+  <script>
+    const apiBadge = document.getElementById('apiBadge');
+    const voiceSelect = document.getElementById('voiceSelect');
+    const styleSelect = document.getElementById('styleSelect');
+    const speedInput = document.getElementById('speedInput');
+    const speedVal = document.getElementById('speedVal');
+    const scriptText = document.getElementById('scriptText');
+    const scriptFile = document.getElementById('scriptFile');
+    const previewBtn = document.getElementById('previewBtn');
+    const chunkPreviewInfo = document.getElementById('chunkPreviewInfo');
+    const generateBtn = document.getElementById('generateBtn');
+    const errorBox = document.getElementById('errorBox');
+    const progressSection = document.getElementById('progressSection');
+    const progressText = document.getElementById('progressText');
+    const progressBar = document.getElementById('progressBar');
+    const resultsCard = document.getElementById('resultsCard');
+    const summaryMeta = document.getElementById('summaryMeta');
+    const downloadCompleteBtn = document.getElementById('downloadCompleteBtn');
+    const completeAudioPlayer = document.getElementById('completeAudioPlayer');
+    const chunksList = document.getElementById('chunksList');
+
+    speedInput.addEventListener('input', () => {
+      speedVal.textContent = Number(speedInput.value).toFixed(2) + 'x';
+    });
+
+    scriptFile.addEventListener('change', async () => {
+      const f = scriptFile.files[0];
+      if (!f) return;
+      const text = await f.text();
+      scriptText.value = text;
+    });
+
+    function showError(msg) {
+      errorBox.textContent = msg;
+      errorBox.style.display = 'block';
+    }
+
+    function clearError() {
+      errorBox.style.display = 'none';
+      errorBox.textContent = '';
+    }
+
+    async function loadConfig() {
+      const res = await fetch('/api/config');
+      const cfg = await res.json();
+      if (cfg.api_key_configured) {
+        apiBadge.textContent = 'GEMINI_API_KEY Ready';
+        apiBadge.className = 'badge ok';
+      } else {
+        apiBadge.textContent = 'GEMINI_API_KEY Missing';
+        apiBadge.className = 'badge err';
+      }
+
+      voiceSelect.innerHTML = '';
+      const defaultVoice = cfg.default_voice || 'Algenib';
+      cfg.voices.forEach(v => {
+        const opt = document.createElement('option');
+        opt.value = v.name;
+        opt.textContent = `${v.name} (${v.gender}) — ${v.tone}`;
+        if (v.name === defaultVoice) {
+          opt.selected = true;
+        }
+        voiceSelect.appendChild(opt);
+      });
+
+      styleSelect.innerHTML = '';
+      cfg.styles.forEach(s => {
+        const opt = document.createElement('option');
+        opt.value = s.key;
+        opt.textContent = s.label;
+        styleSelect.appendChild(opt);
+      });
+    }
+
+    previewBtn.addEventListener('click', async () => {
+      clearError();
+      const fd = new FormData();
+      fd.append('script_text', scriptText.value);
+      fd.append('max_chars', document.getElementById('maxCharsInput').value);
+      const res = await fetch('/api/preview-chunks', { method: 'POST', body: fd });
+      const data = await res.json();
+      chunkPreviewInfo.textContent = `Script will split cleanly into ${data.chunk_count} sentence-safe chunk(s).`;
+      const listEl = document.getElementById('chunkPreviewList');
+      listEl.innerHTML = '';
+      (data.chunks || []).forEach((ch, idx) => {
+        const div = document.createElement('div');
+        div.className = 'preview-chip';
+        div.textContent = `${idx + 1}. ${ch}`;
+        listEl.appendChild(div);
+      });
+    });
+
+    generateBtn.addEventListener('click', async () => {
+      clearError();
+      resultsCard.style.display = 'none';
+
+      const fd = new FormData();
+      fd.append('script_text', scriptText.value);
+      if (scriptFile.files[0]) {
+        fd.append('script_file', scriptFile.files[0]);
+      }
+      fd.append('voice_name', voiceSelect.value);
+      fd.append('style_key', styleSelect.value);
+      fd.append('custom_style', document.getElementById('customStyleInput').value);
+      fd.append('speed', speedInput.value);
+      fd.append('max_chars', document.getElementById('maxCharsInput').value);
+      fd.append('pause_ms', document.getElementById('pauseMsInput').value);
+
+      generateBtn.disabled = true;
+      progressSection.style.display = 'block';
+      progressText.textContent = 'Submitting job...';
+      progressBar.style.width = '5%';
+
+      try {
+        const res = await fetch('/api/generate', { method: 'POST', body: fd });
+        const data = await res.json();
+        if (!res.ok) {
+          throw new Error(data.detail || 'Failed to start generation');
+        }
+        const jobId = data.job_id;
+        await pollJob(jobId);
+      } catch (err) {
+        showError(err.message);
+        generateBtn.disabled = false;
+      }
+    });
+
+    async function pollJob(jobId) {
+      while (true) {
+        const res = await fetch(`/api/jobs/${jobId}`);
+        const job = await res.json();
+        progressText.textContent = job.message || job.status;
+        if (job.total > 0) {
+          const pct = Math.min(95, Math.round((job.current / job.total) * 90));
+          progressBar.style.width = pct + '%';
+        }
+        if (job.status === 'completed') {
+          progressBar.style.width = '100%';
+          renderResults(jobId, job.result);
+          generateBtn.disabled = false;
+          break;
+        }
+        if (job.status === 'failed') {
+          showError(job.error || 'Voiceover generation failed.');
+          generateBtn.disabled = false;
+          break;
+        }
+        await new Promise(r => setTimeout(r, 1200));
+      }
+    }
+
+    function renderResults(jobId, result) {
+      resultsCard.style.display = 'block';
+      summaryMeta.textContent = `Model: ${result.model} | Voice: ${result.voice} | Chunks: ${result.chunk_count} | Total Duration: ${result.total_duration_sec}s`;
+
+      const mergedUrl = `/api/download/${jobId}/${result.merged_filename}`;
+      downloadCompleteBtn.href = mergedUrl;
+      downloadCompleteBtn.download = result.merged_filename;
+      completeAudioPlayer.src = mergedUrl;
+
+      chunksList.innerHTML = '';
+      result.chunks.forEach(c => {
+        const url = `/api/download/${jobId}/${c.filename}`;
+        const div = document.createElement('div');
+        div.className = 'chunk-item';
+        div.innerHTML = `
+          <div class="chunk-head">
+            <strong>Chunk ${c.index} (${c.duration_sec}s)</strong>
+            <a class="dl-btn" href="${url}" download="${c.filename}">Download ${c.filename}</a>
+          </div>
+          <div class="chunk-text"></div>
+          <audio controls src="${url}"></audio>
+        `;
+        div.querySelector('.chunk-text').textContent = c.text;
+        chunksList.appendChild(div);
+      });
+    }
+
+    loadConfig();
+  </script>
+</body>
+</html>

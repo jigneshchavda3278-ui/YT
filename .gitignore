@@ -1,0 +1,29 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node / Remotion
+node_modules/
+.remotion/
+dist/
+build/
+
+# Generated TTS & video outputs
+outputs/
+*.mp4
+*.wav
+*.mp3
+*.srt
+
+# OS / Editor
+.DS_Store
+Thumbs.db

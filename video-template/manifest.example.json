@@ -1,0 +1,3134 @@
+{
+  "topic": "Bhasmasur aur Mohini - ek vardaan, ek chhal, aur ek twist",
+  "slug": "bhasmasur-aur-mohini",
+  "mode": "short",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "tone": "dramatic",
+  "voice": "gemini-3.1-flash-tts-preview:Algenib",
+  "scenes": [
+    {
+      "id": "scene_001",
+      "phase": "hook",
+      "narration": "उसने महादेव से ऐसा वरदान लिया जो सब मिटा दे।",
+      "title_card": {
+        "title": "भस्मासुर",
+        "subtitle": "एक खतरनाक वरदान"
+      },
+      "location_label": "",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "glowing_hand",
+          "expression": "fierce",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "neutral",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "boon_aura",
+      "background_mood": "battle",
+      "highlight_words": [
+        "महादेव",
+        "वरदान"
+      ],
+      "camera": "zoom_in",
+      "sfx": "dhol_impact",
+      "strings": false,
+      "duration": 3.7333,
+      "status": "done",
+      "audio_file": "audio/scene_001.wav",
+      "audio_duration": 3.473,
+      "duration_frames": 112,
+      "word_timings": [
+        {
+          "word": "उसने",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "महादेव",
+          "start": 0.34,
+          "end": 0.9
+        },
+        {
+          "word": "से",
+          "start": 0.9,
+          "end": 1.12
+        },
+        {
+          "word": "ऐसा",
+          "start": 1.12,
+          "end": 1.46
+        },
+        {
+          "word": "वरदान",
+          "start": 1.46,
+          "end": 1.8
+        },
+        {
+          "word": "लिया",
+          "start": 1.8,
+          "end": 2.08
+        },
+        {
+          "word": "जो",
+          "start": 2.34,
+          "end": 2.56
+        },
+        {
+          "word": "सब",
+          "start": 2.56,
+          "end": 2.92
+        },
+        {
+          "word": "मिटा",
+          "start": 2.92,
+          "end": 3.12
+        },
+        {
+          "word": "दे।",
+          "start": 3.12,
+          "end": 3.28
+        }
+      ]
+    },
+    {
+      "id": "scene_002",
+      "phase": "hook",
+      "narration": "फिर वह उसी वरदान को महादेव पर आज़माने चला।",
+      "title_card": {
+        "title": "भस्मासुर",
+        "subtitle": ""
+      },
+      "location_label": "",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "lunging_hand",
+          "expression": "angry",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "shiv",
+          "pose": "retreating",
+          "expression": "shocked",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "fire_sparks",
+      "background_mood": "fire",
+      "highlight_words": [
+        "उसी वरदान",
+        "महादेव"
+      ],
+      "camera": "pan_right",
+      "sfx": "fire_whoosh",
+      "strings": false,
+      "duration": 3.8333,
+      "status": "done",
+      "audio_file": "audio/scene_002.wav",
+      "audio_duration": 3.5891,
+      "duration_frames": 115,
+      "word_timings": [
+        {
+          "word": "फिर",
+          "start": 0.0,
+          "end": 0.28
+        },
+        {
+          "word": "वह",
+          "start": 0.28,
+          "end": 0.52
+        },
+        {
+          "word": "उसी",
+          "start": 0.52,
+          "end": 0.82
+        },
+        {
+          "word": "वरदान",
+          "start": 0.82,
+          "end": 1.26
+        },
+        {
+          "word": "को",
+          "start": 1.26,
+          "end": 1.62
+        },
+        {
+          "word": "महादेव",
+          "start": 1.62,
+          "end": 2.4
+        },
+        {
+          "word": "पर",
+          "start": 2.4,
+          "end": 2.62
+        },
+        {
+          "word": "आज़माने",
+          "start": 2.62,
+          "end": 3.18
+        },
+        {
+          "word": "चला।",
+          "start": 3.18,
+          "end": 3.42
+        }
+      ]
+    },
+    {
+      "id": "scene_003",
+      "phase": "hook",
+      "narration": "एक चाल चली और अंत में राख कौन हुआ?",
+      "title_card": {
+        "title": "भस्मासुर",
+        "subtitle": "अंत में राख कौन हुआ?"
+      },
+      "location_label": "",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "glowing_hand",
+          "expression": "shocked",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "mohini",
+          "pose": "dance_pose",
+          "expression": "confident",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "vs_split",
+      "background_mood": "battle",
+      "highlight_words": [
+        "चाल",
+        "राख कौन हुआ"
+      ],
+      "camera": "zoom_in",
+      "sfx": "dhol_impact",
+      "strings": false,
+      "duration": 2.9667,
+      "status": "done",
+      "audio_file": "audio/scene_003.wav",
+      "audio_duration": 2.7113,
+      "duration_frames": 89,
+      "word_timings": [
+        {
+          "word": "एक",
+          "start": 0.0,
+          "end": 0.3
+        },
+        {
+          "word": "चाल",
+          "start": 0.3,
+          "end": 0.62
+        },
+        {
+          "word": "चली",
+          "start": 0.62,
+          "end": 1.0
+        },
+        {
+          "word": "और",
+          "start": 1.0,
+          "end": 1.38
+        },
+        {
+          "word": "अंत",
+          "start": 1.38,
+          "end": 1.6
+        },
+        {
+          "word": "में",
+          "start": 1.6,
+          "end": 1.86
+        },
+        {
+          "word": "राख",
+          "start": 1.86,
+          "end": 2.1
+        },
+        {
+          "word": "कौन",
+          "start": 2.1,
+          "end": 2.36
+        },
+        {
+          "word": "हुआ?",
+          "start": 2.36,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "id": "scene_004",
+      "phase": "story",
+      "narration": "यह कहानी एक ऐसे असुर की है, जिसने घोर तपस्या से पूरे ब्रह्मांड को हिला दिया।",
+      "title_card": {
+        "title": "कठोर तपस्या",
+        "subtitle": "पुराणों की कथा"
+      },
+      "location_label": "तपोवन",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "meditating",
+          "expression": "fierce",
+          "glow": false,
+          "side": "center"
+        }
+      ],
+      "prop": "cosmic_rings",
+      "background_mood": "night",
+      "highlight_words": [
+        "घोर तपस्या",
+        "ब्रह्मांड"
+      ],
+      "camera": "zoom_in",
+      "sfx": "whoosh",
+      "strings": false,
+      "duration": 9.0667,
+      "status": "done",
+      "audio_file": "audio/scene_004.wav",
+      "audio_duration": 8.6358,
+      "duration_frames": 272,
+      "word_timings": [
+        {
+          "word": "यह",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "कहानी",
+          "start": 0.52,
+          "end": 1.28
+        },
+        {
+          "word": "एक",
+          "start": 1.28,
+          "end": 2.04
+        },
+        {
+          "word": "ऐसे",
+          "start": 2.04,
+          "end": 2.6
+        },
+        {
+          "word": "असुर",
+          "start": 2.6,
+          "end": 3.1
+        },
+        {
+          "word": "की",
+          "start": 3.1,
+          "end": 3.32
+        },
+        {
+          "word": "है,",
+          "start": 3.32,
+          "end": 3.78
+        },
+        {
+          "word": "जिसने",
+          "start": 3.9,
+          "end": 4.48
+        },
+        {
+          "word": "घोर",
+          "start": 4.48,
+          "end": 5.14
+        },
+        {
+          "word": "तपस्या",
+          "start": 5.14,
+          "end": 5.78
+        },
+        {
+          "word": "से",
+          "start": 5.78,
+          "end": 6.24
+        },
+        {
+          "word": "पूरे",
+          "start": 6.24,
+          "end": 6.96
+        },
+        {
+          "word": "ब्रह्मांड",
+          "start": 6.96,
+          "end": 7.82
+        },
+        {
+          "word": "को",
+          "start": 7.82,
+          "end": 7.96
+        },
+        {
+          "word": "हिला",
+          "start": 7.96,
+          "end": 8.28
+        },
+        {
+          "word": "दिया।",
+          "start": 8.28,
+          "end": 8.54
+        }
+      ]
+    },
+    {
+      "id": "scene_005",
+      "phase": "story",
+      "narration": "असीम शक्ति पाने के लिए भस्मासुर ने केदारनाथ के पास कठोर तप करना शुरू कर दिया।",
+      "title_card": null,
+      "location_label": "केदारनाथ क्षेत्र",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "meditating",
+          "expression": "neutral",
+          "glow": false,
+          "side": "center"
+        }
+      ],
+      "prop": "havan_fire",
+      "background_mood": "dusk",
+      "highlight_words": [
+        "असीम शक्ति",
+        "केदारनाथ"
+      ],
+      "camera": "pan_up",
+      "sfx": "none",
+      "strings": false,
+      "duration": 8.4,
+      "status": "done",
+      "audio_file": "audio/scene_005.wav",
+      "audio_duration": 7.9675,
+      "duration_frames": 252,
+      "word_timings": [
+        {
+          "word": "असीम",
+          "start": 0.0,
+          "end": 0.8
+        },
+        {
+          "word": "शक्ति",
+          "start": 0.8,
+          "end": 0.94
+        },
+        {
+          "word": "पाने",
+          "start": 0.94,
+          "end": 1.38
+        },
+        {
+          "word": "के",
+          "start": 1.38,
+          "end": 1.74
+        },
+        {
+          "word": "लिए",
+          "start": 1.74,
+          "end": 2.12
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 2.64,
+          "end": 3.32
+        },
+        {
+          "word": "ने",
+          "start": 3.32,
+          "end": 3.84
+        },
+        {
+          "word": "केदारनाथ",
+          "start": 3.84,
+          "end": 4.38
+        },
+        {
+          "word": "के",
+          "start": 4.38,
+          "end": 4.7
+        },
+        {
+          "word": "पास",
+          "start": 4.7,
+          "end": 4.9
+        },
+        {
+          "word": "कठोर",
+          "start": 4.9,
+          "end": 5.3
+        },
+        {
+          "word": "तप",
+          "start": 5.6,
+          "end": 6.24
+        },
+        {
+          "word": "करना",
+          "start": 6.24,
+          "end": 6.62
+        },
+        {
+          "word": "शुरू",
+          "start": 6.62,
+          "end": 7.02
+        },
+        {
+          "word": "कर",
+          "start": 7.02,
+          "end": 7.54
+        },
+        {
+          "word": "दिया।",
+          "start": 7.54,
+          "end": 7.84
+        }
+      ]
+    },
+    {
+      "id": "scene_006",
+      "phase": "story",
+      "narration": "न भूख की चिंता, न प्यास का ध्यान, वह केवल शिव को पुकारता रहा।",
+      "title_card": null,
+      "location_label": "घोर तप",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "praying",
+          "expression": "neutral",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "havan_fire",
+      "background_mood": "night",
+      "highlight_words": [
+        "चिंता",
+        "शिव"
+      ],
+      "camera": "zoom_out",
+      "sfx": "none",
+      "strings": false,
+      "duration": 7.4667,
+      "status": "done",
+      "audio_file": "audio/scene_006.wav",
+      "audio_duration": 7.0632,
+      "duration_frames": 224,
+      "word_timings": [
+        {
+          "word": "न",
+          "start": 0.0,
+          "end": 0.52
+        },
+        {
+          "word": "भूख",
+          "start": 0.52,
+          "end": 0.94
+        },
+        {
+          "word": "की",
+          "start": 0.94,
+          "end": 1.22
+        },
+        {
+          "word": "चिंता,",
+          "start": 1.22,
+          "end": 1.72
+        },
+        {
+          "word": "न",
+          "start": 2.12,
+          "end": 2.62
+        },
+        {
+          "word": "प्यास",
+          "start": 2.62,
+          "end": 3.06
+        },
+        {
+          "word": "का",
+          "start": 3.06,
+          "end": 3.26
+        },
+        {
+          "word": "ध्यान,",
+          "start": 3.26,
+          "end": 3.72
+        },
+        {
+          "word": "वह",
+          "start": 4.24,
+          "end": 4.6
+        },
+        {
+          "word": "केवल",
+          "start": 4.6,
+          "end": 5.28
+        },
+        {
+          "word": "शिव",
+          "start": 5.28,
+          "end": 5.74
+        },
+        {
+          "word": "को",
+          "start": 5.74,
+          "end": 5.96
+        },
+        {
+          "word": "पुकारता",
+          "start": 5.96,
+          "end": 6.64
+        },
+        {
+          "word": "रहा।",
+          "start": 6.64,
+          "end": 6.9
+        }
+      ]
+    },
+    {
+      "id": "scene_007",
+      "phase": "story",
+      "narration": "कुछ पुराणों में तो वह हवन अग्नि में अपनी ही देह अर्पित करने लगा।",
+      "title_card": null,
+      "location_label": "हवन कुंड",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "praying",
+          "expression": "fierce",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "havan_fire",
+      "background_mood": "fire",
+      "highlight_words": [
+        "हवन अग्नि",
+        "देह अर्पित"
+      ],
+      "camera": "zoom_in",
+      "sfx": "fire_whoosh",
+      "strings": false,
+      "duration": 5.7,
+      "status": "done",
+      "audio_file": "audio/scene_007.wav",
+      "audio_duration": 5.2717,
+      "duration_frames": 171,
+      "word_timings": [
+        {
+          "word": "कुछ",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "पुराणों",
+          "start": 0.4,
+          "end": 0.96
+        },
+        {
+          "word": "में",
+          "start": 0.96,
+          "end": 1.2
+        },
+        {
+          "word": "तो",
+          "start": 1.2,
+          "end": 1.58
+        },
+        {
+          "word": "वह",
+          "start": 1.58,
+          "end": 1.86
+        },
+        {
+          "word": "हवन",
+          "start": 1.86,
+          "end": 2.3
+        },
+        {
+          "word": "अग्नि",
+          "start": 2.3,
+          "end": 2.76
+        },
+        {
+          "word": "में",
+          "start": 2.76,
+          "end": 3.08
+        },
+        {
+          "word": "अपनी",
+          "start": 3.08,
+          "end": 3.5
+        },
+        {
+          "word": "ही",
+          "start": 3.5,
+          "end": 3.78
+        },
+        {
+          "word": "देह",
+          "start": 3.78,
+          "end": 4.16
+        },
+        {
+          "word": "अर्पित",
+          "start": 4.16,
+          "end": 4.58
+        },
+        {
+          "word": "करने",
+          "start": 4.58,
+          "end": 4.88
+        },
+        {
+          "word": "लगा।",
+          "start": 4.88,
+          "end": 5.14
+        }
+      ]
+    },
+    {
+      "id": "scene_008",
+      "phase": "story",
+      "narration": "तब भक्तवत्सल महादेव उसकी तपस्या से प्रसन्न होकर स्वयं उसके सामने प्रकट हुए।",
+      "title_card": {
+        "title": "महादेव का आगमन",
+        "subtitle": "भक्तवत्सल शिव"
+      },
+      "location_label": "दिव्य प्रकाश",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "happy",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "namaste",
+          "expression": "happy",
+          "glow": false,
+          "side": "right"
+        }
+      ],
+      "prop": "sun_aura",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "महादेव",
+        "प्रकट"
+      ],
+      "camera": "zoom_in",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 7.2333,
+      "status": "done",
+      "audio_file": "audio/scene_008.wav",
+      "audio_duration": 6.814,
+      "duration_frames": 217,
+      "word_timings": [
+        {
+          "word": "तब",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "भक्तवत्सल",
+          "start": 0.32,
+          "end": 0.7
+        },
+        {
+          "word": "महादेव",
+          "start": 0.7,
+          "end": 1.2
+        },
+        {
+          "word": "उसकी",
+          "start": 1.2,
+          "end": 1.96
+        },
+        {
+          "word": "तपस्या",
+          "start": 1.96,
+          "end": 2.62
+        },
+        {
+          "word": "से",
+          "start": 2.62,
+          "end": 3.22
+        },
+        {
+          "word": "प्रसन्न",
+          "start": 3.22,
+          "end": 3.44
+        },
+        {
+          "word": "होकर",
+          "start": 3.84,
+          "end": 4.12
+        },
+        {
+          "word": "स्वयं",
+          "start": 4.12,
+          "end": 4.38
+        },
+        {
+          "word": "उसके",
+          "start": 4.38,
+          "end": 5.16
+        },
+        {
+          "word": "सामने",
+          "start": 5.16,
+          "end": 5.58
+        },
+        {
+          "word": "प्रकट",
+          "start": 5.58,
+          "end": 6.12
+        },
+        {
+          "word": "हुए।",
+          "start": 6.12,
+          "end": 6.44
+        }
+      ]
+    },
+    {
+      "id": "scene_009",
+      "phase": "story",
+      "narration": "शिव ने कहा, हे असुर, तुम्हारे तप से मैं प्रसन्न हूँ, जो चाहो वरदान मांगो।",
+      "title_card": null,
+      "location_label": "वरदान का क्षण",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "neutral",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "cosmic_rings",
+      "background_mood": "day",
+      "highlight_words": [
+        "प्रसन्न",
+        "वरदान मांगो"
+      ],
+      "camera": "zoom_out",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 6.5333,
+      "status": "done",
+      "audio_file": "audio/scene_009.wav",
+      "audio_duration": 6.1256,
+      "duration_frames": 196,
+      "word_timings": [
+        {
+          "word": "शिव",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "ने",
+          "start": 0.54,
+          "end": 0.68
+        },
+        {
+          "word": "कहा,",
+          "start": 0.68,
+          "end": 0.86
+        },
+        {
+          "word": "हे",
+          "start": 1.38,
+          "end": 1.64
+        },
+        {
+          "word": "असुर,",
+          "start": 1.64,
+          "end": 2.04
+        },
+        {
+          "word": "तुम्हारे",
+          "start": 2.48,
+          "end": 2.96
+        },
+        {
+          "word": "तप",
+          "start": 2.96,
+          "end": 3.4
+        },
+        {
+          "word": "से",
+          "start": 3.4,
+          "end": 3.56
+        },
+        {
+          "word": "मैं",
+          "start": 3.56,
+          "end": 3.7
+        },
+        {
+          "word": "प्रसन्न",
+          "start": 3.7,
+          "end": 3.94
+        },
+        {
+          "word": "हूँ,",
+          "start": 3.94,
+          "end": 4.54
+        },
+        {
+          "word": "जो",
+          "start": 4.54,
+          "end": 4.84
+        },
+        {
+          "word": "चाहो",
+          "start": 4.84,
+          "end": 5.28
+        },
+        {
+          "word": "वरदान",
+          "start": 5.28,
+          "end": 5.7
+        },
+        {
+          "word": "मांगो।",
+          "start": 5.7,
+          "end": 6.04
+        }
+      ]
+    },
+    {
+      "id": "scene_010",
+      "phase": "story",
+      "narration": "भस्मासुर ने अमरता जैसा वरदान मांगा कि मैं जिसके सिर पर हाथ रखूं, वह भस्म हो जाए।",
+      "title_card": {
+        "title": "भस्म वरदान",
+        "subtitle": "जिस पर हाथ, वह राख"
+      },
+      "location_label": "मांग",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "glowing_hand",
+          "expression": "confident",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "boon_aura",
+      "background_mood": "dusk",
+      "highlight_words": [
+        "सिर पर हाथ",
+        "भस्म"
+      ],
+      "camera": "zoom_in",
+      "sfx": "dhol_impact",
+      "strings": false,
+      "duration": 7.3667,
+      "status": "done",
+      "audio_file": "audio/scene_010.wav",
+      "audio_duration": 6.9395,
+      "duration_frames": 221,
+      "word_timings": [
+        {
+          "word": "भस्मासुर",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "ने",
+          "start": 0.6,
+          "end": 0.74
+        },
+        {
+          "word": "अमरता",
+          "start": 0.74,
+          "end": 1.18
+        },
+        {
+          "word": "जैसा",
+          "start": 1.18,
+          "end": 2.02
+        },
+        {
+          "word": "वरदान",
+          "start": 2.02,
+          "end": 2.38
+        },
+        {
+          "word": "मांगा",
+          "start": 2.38,
+          "end": 2.82
+        },
+        {
+          "word": "कि",
+          "start": 2.82,
+          "end": 3.3
+        },
+        {
+          "word": "मैं",
+          "start": 3.58,
+          "end": 3.74
+        },
+        {
+          "word": "जिसके",
+          "start": 3.74,
+          "end": 3.96
+        },
+        {
+          "word": "सिर",
+          "start": 3.96,
+          "end": 4.36
+        },
+        {
+          "word": "पर",
+          "start": 4.36,
+          "end": 4.86
+        },
+        {
+          "word": "हाथ",
+          "start": 4.86,
+          "end": 5.16
+        },
+        {
+          "word": "रखूं,",
+          "start": 5.16,
+          "end": 5.78
+        },
+        {
+          "word": "वह",
+          "start": 5.86,
+          "end": 6.06
+        },
+        {
+          "word": "भस्म",
+          "start": 6.06,
+          "end": 6.48
+        },
+        {
+          "word": "हो",
+          "start": 6.48,
+          "end": 6.68
+        },
+        {
+          "word": "जाए।",
+          "start": 6.68,
+          "end": 6.9
+        }
+      ]
+    },
+    {
+      "id": "scene_011",
+      "phase": "story",
+      "narration": "भोलेनाथ ने बिना छल सोचे तथास्तु कह दिया, और भस्मासुर को वह दिव्य शक्ति मिल गई।",
+      "title_card": null,
+      "location_label": "तथास्तु",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "neutral",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "glowing_hand",
+          "expression": "happy",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "boon_aura",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "तथास्तु",
+        "दिव्य शक्ति"
+      ],
+      "camera": "pan_right",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 6.9667,
+      "status": "done",
+      "audio_file": "audio/scene_011.wav",
+      "audio_duration": 6.557,
+      "duration_frames": 209,
+      "word_timings": [
+        {
+          "word": "भोलेनाथ",
+          "start": 0.0,
+          "end": 0.46
+        },
+        {
+          "word": "ने",
+          "start": 0.46,
+          "end": 0.74
+        },
+        {
+          "word": "बिना",
+          "start": 0.74,
+          "end": 0.92
+        },
+        {
+          "word": "छल",
+          "start": 0.92,
+          "end": 1.26
+        },
+        {
+          "word": "सोचे",
+          "start": 1.26,
+          "end": 1.58
+        },
+        {
+          "word": "तथास्तु",
+          "start": 1.58,
+          "end": 2.06
+        },
+        {
+          "word": "कह",
+          "start": 2.06,
+          "end": 2.96
+        },
+        {
+          "word": "दिया,",
+          "start": 2.96,
+          "end": 3.16
+        },
+        {
+          "word": "और",
+          "start": 3.16,
+          "end": 3.48
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 3.76,
+          "end": 4.08
+        },
+        {
+          "word": "को",
+          "start": 4.08,
+          "end": 4.72
+        },
+        {
+          "word": "वह",
+          "start": 4.72,
+          "end": 5.14
+        },
+        {
+          "word": "दिव्य",
+          "start": 5.14,
+          "end": 5.4
+        },
+        {
+          "word": "शक्ति",
+          "start": 5.4,
+          "end": 6.2
+        },
+        {
+          "word": "मिल",
+          "start": 6.2,
+          "end": 6.38
+        },
+        {
+          "word": "गई।",
+          "start": 6.38,
+          "end": 6.52
+        }
+      ]
+    },
+    {
+      "id": "scene_012",
+      "phase": "story",
+      "narration": "वरदान मिलते ही भस्मासुर के मन में अहंकार और लालच का जहर भर गया।",
+      "title_card": {
+        "title": "अहंकार का उदय",
+        "subtitle": "विनाश की शुरुआत"
+      },
+      "location_label": "मोह और घमंड",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "glowing_hand",
+          "expression": "angry",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "fire_sparks",
+      "background_mood": "battle",
+      "highlight_words": [
+        "अहंकार",
+        "लालच"
+      ],
+      "camera": "zoom_in",
+      "sfx": "dhol_impact",
+      "strings": true,
+      "duration": 5.8333,
+      "status": "done",
+      "audio_file": "audio/scene_012.wav",
+      "audio_duration": 5.415,
+      "duration_frames": 175,
+      "word_timings": [
+        {
+          "word": "वरदान",
+          "start": 0.0,
+          "end": 0.6
+        },
+        {
+          "word": "मिलते",
+          "start": 0.6,
+          "end": 1.06
+        },
+        {
+          "word": "ही",
+          "start": 1.06,
+          "end": 1.48
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 1.48,
+          "end": 2.2
+        },
+        {
+          "word": "के",
+          "start": 2.2,
+          "end": 2.36
+        },
+        {
+          "word": "मन",
+          "start": 2.36,
+          "end": 2.56
+        },
+        {
+          "word": "में",
+          "start": 2.56,
+          "end": 3.08
+        },
+        {
+          "word": "अहंकार",
+          "start": 3.08,
+          "end": 3.72
+        },
+        {
+          "word": "और",
+          "start": 3.72,
+          "end": 3.98
+        },
+        {
+          "word": "लालच",
+          "start": 3.98,
+          "end": 4.38
+        },
+        {
+          "word": "का",
+          "start": 4.38,
+          "end": 4.58
+        },
+        {
+          "word": "जहर",
+          "start": 4.58,
+          "end": 4.92
+        },
+        {
+          "word": "भर",
+          "start": 4.92,
+          "end": 5.16
+        },
+        {
+          "word": "गया।",
+          "start": 5.16,
+          "end": 5.38
+        }
+      ]
+    },
+    {
+      "id": "scene_013",
+      "phase": "story",
+      "narration": "उसने सोचा, पहले महादेव पर ही यह वरदान आज़माऊं ताकि सबसे बड़ी शक्ति मेरे पास हो।",
+      "title_card": null,
+      "location_label": "कुटिल विचार",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "lunging_hand",
+          "expression": "fierce",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "shiv",
+          "pose": "standing",
+          "expression": "shocked",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "battle",
+      "highlight_words": [
+        "महादेव",
+        "सबसे बड़ी शक्ति"
+      ],
+      "camera": "pan_left",
+      "sfx": "none",
+      "strings": false,
+      "duration": 6.6,
+      "status": "done",
+      "audio_file": "audio/scene_013.wav",
+      "audio_duration": 6.194,
+      "duration_frames": 198,
+      "word_timings": [
+        {
+          "word": "उसने",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "सोचा,",
+          "start": 0.4,
+          "end": 0.84
+        },
+        {
+          "word": "पहले",
+          "start": 0.84,
+          "end": 1.54
+        },
+        {
+          "word": "महादेव",
+          "start": 1.54,
+          "end": 2.14
+        },
+        {
+          "word": "पर",
+          "start": 2.14,
+          "end": 2.36
+        },
+        {
+          "word": "ही",
+          "start": 2.36,
+          "end": 2.52
+        },
+        {
+          "word": "यह",
+          "start": 2.52,
+          "end": 2.66
+        },
+        {
+          "word": "वरदान",
+          "start": 2.66,
+          "end": 3.04
+        },
+        {
+          "word": "आज़माऊं",
+          "start": 3.04,
+          "end": 3.56
+        },
+        {
+          "word": "ताकि",
+          "start": 3.56,
+          "end": 4.24
+        },
+        {
+          "word": "सबसे",
+          "start": 4.24,
+          "end": 4.74
+        },
+        {
+          "word": "बड़ी",
+          "start": 4.74,
+          "end": 4.96
+        },
+        {
+          "word": "शक्ति",
+          "start": 4.96,
+          "end": 5.36
+        },
+        {
+          "word": "मेरे",
+          "start": 5.36,
+          "end": 5.72
+        },
+        {
+          "word": "पास",
+          "start": 5.72,
+          "end": 6.0
+        },
+        {
+          "word": "हो।",
+          "start": 6.0,
+          "end": 6.16
+        }
+      ]
+    },
+    {
+      "id": "scene_014",
+      "phase": "story",
+      "narration": "यह सोचकर वह अपना जलता हुआ हाथ लेकर सीधे महादेव की ओर दौड़ पड़ा।",
+      "title_card": null,
+      "location_label": "महादेव पर हमला",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "lunging_hand",
+          "expression": "angry",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "fire_sparks",
+      "background_mood": "fire",
+      "highlight_words": [
+        "जलता हुआ हाथ",
+        "दौड़ पड़ा"
+      ],
+      "camera": "zoom_in",
+      "sfx": "fire_whoosh",
+      "strings": false,
+      "duration": 5.4667,
+      "status": "done",
+      "audio_file": "audio/scene_014.wav",
+      "audio_duration": 5.059,
+      "duration_frames": 164,
+      "word_timings": [
+        {
+          "word": "यह",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "सोचकर",
+          "start": 0.34,
+          "end": 0.96
+        },
+        {
+          "word": "वह",
+          "start": 0.96,
+          "end": 1.3
+        },
+        {
+          "word": "अपना",
+          "start": 1.3,
+          "end": 1.66
+        },
+        {
+          "word": "जलता",
+          "start": 1.66,
+          "end": 2.06
+        },
+        {
+          "word": "हुआ",
+          "start": 2.06,
+          "end": 2.3
+        },
+        {
+          "word": "हाथ",
+          "start": 2.3,
+          "end": 2.6
+        },
+        {
+          "word": "लेकर",
+          "start": 2.6,
+          "end": 3.02
+        },
+        {
+          "word": "सीधे",
+          "start": 3.02,
+          "end": 3.66
+        },
+        {
+          "word": "महादेव",
+          "start": 3.66,
+          "end": 4.24
+        },
+        {
+          "word": "की",
+          "start": 4.24,
+          "end": 4.42
+        },
+        {
+          "word": "ओर",
+          "start": 4.42,
+          "end": 4.6
+        },
+        {
+          "word": "दौड़",
+          "start": 4.6,
+          "end": 4.8
+        },
+        {
+          "word": "पड़ा।",
+          "start": 4.8,
+          "end": 5.02
+        }
+      ]
+    },
+    {
+      "id": "scene_015",
+      "phase": "story",
+      "narration": "अपने ही दिए वरदान की मर्यादा रखने के लिए भगवान शिव वहां से दौड़ पड़े।",
+      "title_card": {
+        "title": "शिव का पलायन",
+        "subtitle": "वरदान की मर्यादा"
+      },
+      "location_label": "पर्वत श्रृंखला",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "retreating",
+          "expression": "shocked",
+          "glow": true,
+          "side": "right"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "lunging_hand",
+          "expression": "angry",
+          "glow": true,
+          "side": "left"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "dusk",
+      "highlight_words": [
+        "वरदान की मर्यादा",
+        "भगवान शिव"
+      ],
+      "camera": "pan_right",
+      "sfx": "whoosh",
+      "strings": false,
+      "duration": 5.1333,
+      "status": "done",
+      "audio_file": "audio/scene_015.wav",
+      "audio_duration": 4.719,
+      "duration_frames": 154,
+      "word_timings": [
+        {
+          "word": "अपने",
+          "start": 0.0,
+          "end": 0.38
+        },
+        {
+          "word": "ही",
+          "start": 0.38,
+          "end": 0.52
+        },
+        {
+          "word": "दिए",
+          "start": 0.52,
+          "end": 0.58
+        },
+        {
+          "word": "वरदान",
+          "start": 0.58,
+          "end": 0.82
+        },
+        {
+          "word": "की",
+          "start": 0.82,
+          "end": 1.3
+        },
+        {
+          "word": "मर्यादा",
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "word": "रखने",
+          "start": 1.46,
+          "end": 1.86
+        },
+        {
+          "word": "के",
+          "start": 1.86,
+          "end": 2.24
+        },
+        {
+          "word": "लिए",
+          "start": 2.24,
+          "end": 2.66
+        },
+        {
+          "word": "भगवान",
+          "start": 2.88,
+          "end": 3.42
+        },
+        {
+          "word": "शिव",
+          "start": 3.42,
+          "end": 3.7
+        },
+        {
+          "word": "वहां",
+          "start": 3.7,
+          "end": 4.0
+        },
+        {
+          "word": "से",
+          "start": 4.0,
+          "end": 4.18
+        },
+        {
+          "word": "दौड़",
+          "start": 4.18,
+          "end": 4.44
+        },
+        {
+          "word": "पड़े।",
+          "start": 4.44,
+          "end": 4.68
+        }
+      ]
+    },
+    {
+      "id": "scene_016",
+      "phase": "story",
+      "narration": "पहाड़ों, गुफाओं और आकाश के पार, शिव के पीछे-पीछे भस्मासुर काल बनकर भागता रहा।",
+      "title_card": null,
+      "location_label": "आकाश और पर्वत",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "retreating",
+          "expression": "sad",
+          "glow": true,
+          "side": "right"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "lunging_hand",
+          "expression": "fierce",
+          "glow": true,
+          "side": "left"
+        }
+      ],
+      "prop": "cosmic_rings",
+      "background_mood": "night",
+      "highlight_words": [
+        "आकाश के पार",
+        "काल"
+      ],
+      "camera": "pan_left",
+      "sfx": "whoosh",
+      "strings": false,
+      "duration": 6.8667,
+      "status": "done",
+      "audio_file": "audio/scene_016.wav",
+      "audio_duration": 6.459,
+      "duration_frames": 206,
+      "word_timings": [
+        {
+          "word": "पहाड़ों,",
+          "start": 0.0,
+          "end": 0.64
+        },
+        {
+          "word": "गुफाओं",
+          "start": 0.64,
+          "end": 0.78
+        },
+        {
+          "word": "और",
+          "start": 0.82,
+          "end": 1.26
+        },
+        {
+          "word": "आकाश",
+          "start": 1.4,
+          "end": 1.64
+        },
+        {
+          "word": "के",
+          "start": 1.64,
+          "end": 2.26
+        },
+        {
+          "word": "पार,",
+          "start": 2.26,
+          "end": 2.54
+        },
+        {
+          "word": "शिव",
+          "start": 2.96,
+          "end": 3.46
+        },
+        {
+          "word": "के",
+          "start": 3.46,
+          "end": 3.78
+        },
+        {
+          "word": "पीछे-पीछे",
+          "start": 3.78,
+          "end": 4.12
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 4.12,
+          "end": 4.94
+        },
+        {
+          "word": "काल",
+          "start": 5.06,
+          "end": 5.4
+        },
+        {
+          "word": "बनकर",
+          "start": 5.4,
+          "end": 5.8
+        },
+        {
+          "word": "भागता",
+          "start": 5.8,
+          "end": 6.24
+        },
+        {
+          "word": "रहा।",
+          "start": 6.24,
+          "end": 6.42
+        }
+      ]
+    },
+    {
+      "id": "scene_017",
+      "phase": "story",
+      "narration": "महादेव को संकट में देख, सृष्टि के पालनहार भगवान विष्णु स्वयं सहायता के लिए उतरे।",
+      "title_card": {
+        "title": "विष्णु का प्रवेश",
+        "subtitle": "सृष्टि के पालनहार"
+      },
+      "location_label": "वैकुंठ से धरती",
+      "characters": [
+        {
+          "name": "vishnu",
+          "pose": "heroic",
+          "expression": "confident",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "sun_aura",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "भगवान विष्णु",
+        "सहायता"
+      ],
+      "camera": "zoom_in",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 6.3667,
+      "status": "done",
+      "audio_file": "audio/scene_017.wav",
+      "audio_duration": 5.951,
+      "duration_frames": 191,
+      "word_timings": [
+        {
+          "word": "महादेव",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "word": "को",
+          "start": 0.62,
+          "end": 0.76
+        },
+        {
+          "word": "संकट",
+          "start": 0.76,
+          "end": 1.2
+        },
+        {
+          "word": "में",
+          "start": 1.2,
+          "end": 1.44
+        },
+        {
+          "word": "देख,",
+          "start": 1.44,
+          "end": 1.82
+        },
+        {
+          "word": "सृष्टि",
+          "start": 2.0,
+          "end": 2.42
+        },
+        {
+          "word": "के",
+          "start": 2.42,
+          "end": 2.62
+        },
+        {
+          "word": "पालनहार",
+          "start": 2.62,
+          "end": 3.22
+        },
+        {
+          "word": "भगवान",
+          "start": 3.22,
+          "end": 3.64
+        },
+        {
+          "word": "विष्णु",
+          "start": 3.64,
+          "end": 4.18
+        },
+        {
+          "word": "स्वयं",
+          "start": 4.18,
+          "end": 4.78
+        },
+        {
+          "word": "सहायता",
+          "start": 4.78,
+          "end": 5.3
+        },
+        {
+          "word": "के",
+          "start": 5.3,
+          "end": 5.48
+        },
+        {
+          "word": "लिए",
+          "start": 5.48,
+          "end": 5.64
+        },
+        {
+          "word": "उतरे।",
+          "start": 5.64,
+          "end": 5.92
+        }
+      ]
+    },
+    {
+      "id": "scene_018",
+      "phase": "purana_check",
+      "narration": "यहाँ एक ज़रूरी बात जानिए। भागवत पुराण में इस असुर का नाम वृकासुर मिलता है।",
+      "title_card": {
+        "title": "भागवत पुराण",
+        "subtitle": "असली ग्रंथ संदर्भ"
+      },
+      "location_label": "स्कंध १०, अध्याय ८८",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "standing",
+          "expression": "neutral",
+          "glow": false,
+          "side": "center"
+        }
+      ],
+      "prop": "scroll_frame",
+      "background_mood": "night",
+      "highlight_words": [
+        "भागवत पुराण",
+        "वृकासुर"
+      ],
+      "camera": "zoom_out",
+      "sfx": "glow_chime",
+      "strings": true,
+      "duration": 5.9,
+      "status": "done",
+      "audio_file": "audio/scene_018.wav",
+      "audio_duration": 5.484,
+      "duration_frames": 177,
+      "word_timings": [
+        {
+          "word": "यहाँ",
+          "start": 0.0,
+          "end": 0.48
+        },
+        {
+          "word": "एक",
+          "start": 0.48,
+          "end": 0.62
+        },
+        {
+          "word": "ज़रूरी",
+          "start": 0.62,
+          "end": 0.66
+        },
+        {
+          "word": "बात",
+          "start": 0.66,
+          "end": 1.02
+        },
+        {
+          "word": "जानिए।",
+          "start": 1.02,
+          "end": 1.28
+        },
+        {
+          "word": "भागवत",
+          "start": 1.28,
+          "end": 2.0
+        },
+        {
+          "word": "पुराण",
+          "start": 2.14,
+          "end": 2.7
+        },
+        {
+          "word": "में",
+          "start": 2.7,
+          "end": 3.04
+        },
+        {
+          "word": "इस",
+          "start": 3.04,
+          "end": 3.28
+        },
+        {
+          "word": "असुर",
+          "start": 3.28,
+          "end": 3.42
+        },
+        {
+          "word": "का",
+          "start": 3.42,
+          "end": 3.72
+        },
+        {
+          "word": "नाम",
+          "start": 3.72,
+          "end": 4.16
+        },
+        {
+          "word": "वृकासुर",
+          "start": 4.16,
+          "end": 4.92
+        },
+        {
+          "word": "मिलता",
+          "start": 4.92,
+          "end": 5.3
+        },
+        {
+          "word": "है।",
+          "start": 5.3,
+          "end": 5.46
+        }
+      ]
+    },
+    {
+      "id": "scene_019",
+      "phase": "purana_check",
+      "narration": "भागवत पुराण के अनुसार, भगवान विष्णु एक तेजस्वी ब्रह्मचारी बालक के रूप में सामने आए।",
+      "title_card": null,
+      "location_label": "ब्रह्मचारी रूप",
+      "characters": [
+        {
+          "name": "brahmachari",
+          "pose": "pointing",
+          "expression": "confident",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "standing",
+          "expression": "neutral",
+          "glow": false,
+          "side": "right"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "day",
+      "highlight_words": [
+        "ब्रह्मचारी बालक",
+        "भगवान विष्णु"
+      ],
+      "camera": "zoom_in",
+      "sfx": "none",
+      "strings": false,
+      "duration": 6.2667,
+      "status": "done",
+      "audio_file": "audio/scene_019.wav",
+      "audio_duration": 5.86,
+      "duration_frames": 188,
+      "word_timings": [
+        {
+          "word": "भागवत",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "पुराण",
+          "start": 0.54,
+          "end": 0.9
+        },
+        {
+          "word": "के",
+          "start": 0.9,
+          "end": 1.04
+        },
+        {
+          "word": "अनुसार,",
+          "start": 1.04,
+          "end": 1.6
+        },
+        {
+          "word": "भगवान",
+          "start": 1.6,
+          "end": 2.3
+        },
+        {
+          "word": "विष्णु",
+          "start": 2.3,
+          "end": 2.76
+        },
+        {
+          "word": "एक",
+          "start": 2.76,
+          "end": 3.14
+        },
+        {
+          "word": "तेजस्वी",
+          "start": 3.14,
+          "end": 3.72
+        },
+        {
+          "word": "ब्रह्मचारी",
+          "start": 3.72,
+          "end": 4.38
+        },
+        {
+          "word": "बालक",
+          "start": 4.38,
+          "end": 4.7
+        },
+        {
+          "word": "के",
+          "start": 4.7,
+          "end": 4.88
+        },
+        {
+          "word": "रूप",
+          "start": 4.88,
+          "end": 5.06
+        },
+        {
+          "word": "में",
+          "start": 5.06,
+          "end": 5.26
+        },
+        {
+          "word": "सामने",
+          "start": 5.26,
+          "end": 5.64
+        },
+        {
+          "word": "आए।",
+          "start": 5.64,
+          "end": 5.84
+        }
+      ]
+    },
+    {
+      "id": "scene_020",
+      "phase": "purana_check",
+      "narration": "बालक ने चतुराई से कहा कि शिव का वरदान झूठा है, पहले अपने सिर पर आज़माकर देखो।",
+      "title_card": null,
+      "location_label": "बुद्धि का छल",
+      "characters": [
+        {
+          "name": "brahmachari",
+          "pose": "pointing",
+          "expression": "happy",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "thinking",
+          "expression": "shocked",
+          "glow": false,
+          "side": "right"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "dusk",
+      "highlight_words": [
+        "चतुराई",
+        "सिर पर आज़माकर"
+      ],
+      "camera": "pan_left",
+      "sfx": "none",
+      "strings": true,
+      "duration": 7.1667,
+      "status": "done",
+      "audio_file": "audio/scene_020.wav",
+      "audio_duration": 6.7478,
+      "duration_frames": 215,
+      "word_timings": [
+        {
+          "word": "बालक",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "word": "ने",
+          "start": 0.62,
+          "end": 0.82
+        },
+        {
+          "word": "चतुराई",
+          "start": 0.82,
+          "end": 1.38
+        },
+        {
+          "word": "से",
+          "start": 1.38,
+          "end": 1.64
+        },
+        {
+          "word": "कहा",
+          "start": 1.64,
+          "end": 1.94
+        },
+        {
+          "word": "कि",
+          "start": 2.26,
+          "end": 2.46
+        },
+        {
+          "word": "शिव",
+          "start": 2.46,
+          "end": 2.76
+        },
+        {
+          "word": "का",
+          "start": 2.76,
+          "end": 2.98
+        },
+        {
+          "word": "वरदान",
+          "start": 2.98,
+          "end": 3.46
+        },
+        {
+          "word": "झूठा",
+          "start": 3.46,
+          "end": 3.92
+        },
+        {
+          "word": "है,",
+          "start": 3.92,
+          "end": 4.12
+        },
+        {
+          "word": "पहले",
+          "start": 4.52,
+          "end": 4.94
+        },
+        {
+          "word": "अपने",
+          "start": 4.94,
+          "end": 5.36
+        },
+        {
+          "word": "सिर",
+          "start": 5.36,
+          "end": 5.58
+        },
+        {
+          "word": "पर",
+          "start": 5.58,
+          "end": 6.18
+        },
+        {
+          "word": "आज़माकर",
+          "start": 6.18,
+          "end": 6.38
+        },
+        {
+          "word": "देखो।",
+          "start": 6.38,
+          "end": 6.72
+        }
+      ]
+    },
+    {
+      "id": "scene_021",
+      "phase": "mohini_tradition",
+      "narration": "वहीं कुछ कथाओं और लोक-परंपराओं के अनुसार, भगवान विष्णु ने अद्भुत मोहिनी रूप धारण किया।",
+      "title_card": {
+        "title": "मोहिनी अवतार",
+        "subtitle": "कुछ कथाओं के अनुसार"
+      },
+      "location_label": "लोक-कथा परंपरा",
+      "characters": [
+        {
+          "name": "mohini",
+          "pose": "dance_pose",
+          "expression": "happy",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "sun_aura",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "कुछ कथाओं",
+        "मोहिनी रूप"
+      ],
+      "camera": "zoom_in",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 6.8667,
+      "status": "done",
+      "audio_file": "audio/scene_021.wav",
+      "audio_duration": 6.46,
+      "duration_frames": 206,
+      "word_timings": [
+        {
+          "word": "वहीं",
+          "start": 0.0,
+          "end": 0.4
+        },
+        {
+          "word": "कुछ",
+          "start": 0.4,
+          "end": 0.68
+        },
+        {
+          "word": "कथाओं",
+          "start": 0.68,
+          "end": 1.2
+        },
+        {
+          "word": "और",
+          "start": 1.2,
+          "end": 1.48
+        },
+        {
+          "word": "लोक-परंपराओं",
+          "start": 1.48,
+          "end": 1.82
+        },
+        {
+          "word": "के",
+          "start": 1.82,
+          "end": 2.4
+        },
+        {
+          "word": "अनुसार,",
+          "start": 2.4,
+          "end": 2.58
+        },
+        {
+          "word": "भगवान",
+          "start": 2.58,
+          "end": 3.1
+        },
+        {
+          "word": "विष्णु",
+          "start": 3.3,
+          "end": 3.86
+        },
+        {
+          "word": "ने",
+          "start": 3.86,
+          "end": 4.46
+        },
+        {
+          "word": "अद्भुत",
+          "start": 4.46,
+          "end": 5.06
+        },
+        {
+          "word": "मोहिनी",
+          "start": 5.06,
+          "end": 5.54
+        },
+        {
+          "word": "रूप",
+          "start": 5.54,
+          "end": 5.78
+        },
+        {
+          "word": "धारण",
+          "start": 5.78,
+          "end": 6.14
+        },
+        {
+          "word": "किया।",
+          "start": 6.14,
+          "end": 6.44
+        }
+      ]
+    },
+    {
+      "id": "scene_022",
+      "phase": "mohini_tradition",
+      "narration": "इन कथाओं में मोहिनी ने भस्मासुर को अपने मोहक नृत्य के जादू में पूरी तरह उलझा लिया।",
+      "title_card": null,
+      "location_label": "मोहक नृत्य",
+      "characters": [
+        {
+          "name": "mohini",
+          "pose": "dance_pose",
+          "expression": "happy",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "dance_copy",
+          "expression": "happy",
+          "glow": false,
+          "side": "right"
+        }
+      ],
+      "prop": "cosmic_rings",
+      "background_mood": "dusk",
+      "highlight_words": [
+        "मोहिनी",
+        "नृत्य"
+      ],
+      "camera": "pan_right",
+      "sfx": "none",
+      "strings": true,
+      "duration": 6.4333,
+      "status": "done",
+      "audio_file": "audio/scene_022.wav",
+      "audio_duration": 6.027,
+      "duration_frames": 193,
+      "word_timings": [
+        {
+          "word": "इन",
+          "start": 0.0,
+          "end": 0.24
+        },
+        {
+          "word": "कथाओं",
+          "start": 0.24,
+          "end": 0.38
+        },
+        {
+          "word": "में",
+          "start": 0.38,
+          "end": 0.66
+        },
+        {
+          "word": "मोहिनी",
+          "start": 0.66,
+          "end": 0.88
+        },
+        {
+          "word": "ने",
+          "start": 0.88,
+          "end": 1.5
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 1.5,
+          "end": 2.34
+        },
+        {
+          "word": "को",
+          "start": 2.34,
+          "end": 2.62
+        },
+        {
+          "word": "अपने",
+          "start": 2.62,
+          "end": 2.98
+        },
+        {
+          "word": "मोहक",
+          "start": 2.98,
+          "end": 3.4
+        },
+        {
+          "word": "नृत्य",
+          "start": 3.4,
+          "end": 3.84
+        },
+        {
+          "word": "के",
+          "start": 3.84,
+          "end": 4.02
+        },
+        {
+          "word": "जादू",
+          "start": 4.02,
+          "end": 4.38
+        },
+        {
+          "word": "में",
+          "start": 4.38,
+          "end": 4.68
+        },
+        {
+          "word": "पूरी",
+          "start": 4.68,
+          "end": 5.0
+        },
+        {
+          "word": "तरह",
+          "start": 5.0,
+          "end": 5.32
+        },
+        {
+          "word": "उलझा",
+          "start": 5.32,
+          "end": 5.76
+        },
+        {
+          "word": "लिया।",
+          "start": 5.76,
+          "end": 6.0
+        }
+      ]
+    },
+    {
+      "id": "scene_023",
+      "phase": "mohini_tradition",
+      "narration": "नृत्य की नकल करते हुए भस्मासुर अपनी सुध-बुध खो बैठा और मोहिनी के इशारों पर नाचने लगा।",
+      "title_card": null,
+      "location_label": "माया का जाल",
+      "characters": [
+        {
+          "name": "mohini",
+          "pose": "dance_pose",
+          "expression": "confident",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "bhasmasur",
+          "pose": "dance_copy",
+          "expression": "happy",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "night",
+      "highlight_words": [
+        "नकल",
+        "सुध-बुध"
+      ],
+      "camera": "zoom_in",
+      "sfx": "none",
+      "strings": true,
+      "duration": 6.7,
+      "status": "done",
+      "audio_file": "audio/scene_023.wav",
+      "audio_duration": 6.284,
+      "duration_frames": 201,
+      "word_timings": [
+        {
+          "word": "नृत्य",
+          "start": 0.0,
+          "end": 0.62
+        },
+        {
+          "word": "की",
+          "start": 0.62,
+          "end": 0.94
+        },
+        {
+          "word": "नकल",
+          "start": 0.94,
+          "end": 1.3
+        },
+        {
+          "word": "करते",
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "word": "हुए",
+          "start": 1.52,
+          "end": 2.22
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 2.22,
+          "end": 2.58
+        },
+        {
+          "word": "अपनी",
+          "start": 2.58,
+          "end": 2.9
+        },
+        {
+          "word": "सुध-बुध",
+          "start": 2.9,
+          "end": 3.12
+        },
+        {
+          "word": "खो",
+          "start": 3.12,
+          "end": 3.34
+        },
+        {
+          "word": "बैठा",
+          "start": 3.34,
+          "end": 3.74
+        },
+        {
+          "word": "और",
+          "start": 3.74,
+          "end": 4.28
+        },
+        {
+          "word": "मोहिनी",
+          "start": 4.28,
+          "end": 4.72
+        },
+        {
+          "word": "के",
+          "start": 4.72,
+          "end": 4.9
+        },
+        {
+          "word": "इशारों",
+          "start": 4.9,
+          "end": 5.44
+        },
+        {
+          "word": "पर",
+          "start": 5.44,
+          "end": 5.6
+        },
+        {
+          "word": "नाचने",
+          "start": 5.6,
+          "end": 5.96
+        },
+        {
+          "word": "लगा।",
+          "start": 5.96,
+          "end": 6.26
+        }
+      ]
+    },
+    {
+      "id": "scene_024",
+      "phase": "climax",
+      "narration": "अचानक मोहिनी ने नृत्य की एक मुद्रा में अपना हाथ अपने ही सिर पर रख लिया।",
+      "title_card": {
+        "title": "निर्णायक पल",
+        "subtitle": "हाथ सिर पर"
+      },
+      "location_label": "मोड़",
+      "characters": [
+        {
+          "name": "mohini",
+          "pose": "hand_on_head",
+          "expression": "confident",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "cosmic_rings",
+      "background_mood": "battle",
+      "highlight_words": [
+        "मुद्रा",
+        "हाथ अपने ही सिर"
+      ],
+      "camera": "zoom_in",
+      "sfx": "whoosh",
+      "strings": false,
+      "duration": 5.2333,
+      "status": "done",
+      "audio_file": "audio/scene_024.wav",
+      "audio_duration": 4.802,
+      "duration_frames": 157,
+      "word_timings": [
+        {
+          "word": "अचानक",
+          "start": 0.0,
+          "end": 0.54
+        },
+        {
+          "word": "मोहिनी",
+          "start": 0.54,
+          "end": 0.68
+        },
+        {
+          "word": "ने",
+          "start": 0.68,
+          "end": 1.0
+        },
+        {
+          "word": "नृत्य",
+          "start": 1.0,
+          "end": 1.14
+        },
+        {
+          "word": "की",
+          "start": 1.14,
+          "end": 1.56
+        },
+        {
+          "word": "एक",
+          "start": 1.56,
+          "end": 1.78
+        },
+        {
+          "word": "मुद्रा",
+          "start": 1.78,
+          "end": 1.96
+        },
+        {
+          "word": "में",
+          "start": 1.96,
+          "end": 2.3
+        },
+        {
+          "word": "अपना",
+          "start": 2.3,
+          "end": 2.78
+        },
+        {
+          "word": "हाथ",
+          "start": 2.78,
+          "end": 3.14
+        },
+        {
+          "word": "अपने",
+          "start": 3.14,
+          "end": 3.42
+        },
+        {
+          "word": "ही",
+          "start": 3.42,
+          "end": 3.8
+        },
+        {
+          "word": "सिर",
+          "start": 3.8,
+          "end": 3.96
+        },
+        {
+          "word": "पर",
+          "start": 3.96,
+          "end": 4.34
+        },
+        {
+          "word": "रख",
+          "start": 4.34,
+          "end": 4.54
+        },
+        {
+          "word": "लिया।",
+          "start": 4.54,
+          "end": 4.78
+        }
+      ]
+    },
+    {
+      "id": "scene_025",
+      "phase": "climax",
+      "narration": "उन्हीं की नकल में भस्मासुर ने भी बिना सोचे अपना चमकता हाथ अपने सिर पर रख दिया।",
+      "title_card": null,
+      "location_label": "अंतिम भूल",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "hand_on_head",
+          "expression": "shocked",
+          "glow": true,
+          "side": "center"
+        }
+      ],
+      "prop": "boon_aura",
+      "background_mood": "fire",
+      "highlight_words": [
+        "चमकता हाथ",
+        "अपने सिर पर"
+      ],
+      "camera": "zoom_in",
+      "sfx": "dhol_impact",
+      "strings": false,
+      "duration": 5.8333,
+      "status": "done",
+      "audio_file": "audio/scene_025.wav",
+      "audio_duration": 5.426,
+      "duration_frames": 175,
+      "word_timings": [
+        {
+          "word": "उन्हीं",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "की",
+          "start": 0.42,
+          "end": 0.56
+        },
+        {
+          "word": "नकल",
+          "start": 0.56,
+          "end": 0.7
+        },
+        {
+          "word": "में",
+          "start": 0.7,
+          "end": 0.84
+        },
+        {
+          "word": "भस्मासुर",
+          "start": 0.84,
+          "end": 1.3
+        },
+        {
+          "word": "ने",
+          "start": 1.3,
+          "end": 1.94
+        },
+        {
+          "word": "भी",
+          "start": 1.94,
+          "end": 2.08
+        },
+        {
+          "word": "बिना",
+          "start": 2.08,
+          "end": 2.26
+        },
+        {
+          "word": "सोचे",
+          "start": 2.26,
+          "end": 2.58
+        },
+        {
+          "word": "अपना",
+          "start": 2.58,
+          "end": 2.96
+        },
+        {
+          "word": "चमकता",
+          "start": 2.96,
+          "end": 3.42
+        },
+        {
+          "word": "हाथ",
+          "start": 3.42,
+          "end": 3.94
+        },
+        {
+          "word": "अपने",
+          "start": 3.94,
+          "end": 4.22
+        },
+        {
+          "word": "सिर",
+          "start": 4.22,
+          "end": 4.6
+        },
+        {
+          "word": "पर",
+          "start": 4.6,
+          "end": 4.78
+        },
+        {
+          "word": "रख",
+          "start": 4.78,
+          "end": 4.96
+        },
+        {
+          "word": "दिया।",
+          "start": 4.96,
+          "end": 5.4
+        }
+      ]
+    },
+    {
+      "id": "scene_026",
+      "phase": "climax",
+      "narration": "उसी क्षण उसके अपने वरदान की अग्नि भड़क उठी और वह पल भर में राख हो गया।",
+      "title_card": {
+        "title": "भस्मासुर का अंत",
+        "subtitle": "स्वयं के वरदान से भस्म"
+      },
+      "location_label": "अग्नि प्रलय",
+      "characters": [
+        {
+          "name": "bhasmasur",
+          "pose": "ash_fade",
+          "expression": "shocked",
+          "glow": false,
+          "side": "center"
+        }
+      ],
+      "prop": "havan_fire",
+      "background_mood": "fire",
+      "highlight_words": [
+        "अग्नि",
+        "राख"
+      ],
+      "camera": "zoom_out",
+      "sfx": "fire_whoosh",
+      "strings": false,
+      "duration": 5.8333,
+      "status": "done",
+      "audio_file": "audio/scene_026.wav",
+      "audio_duration": 5.419,
+      "duration_frames": 175,
+      "word_timings": [
+        {
+          "word": "उसी",
+          "start": 0.0,
+          "end": 0.32
+        },
+        {
+          "word": "क्षण",
+          "start": 0.32,
+          "end": 0.72
+        },
+        {
+          "word": "उसके",
+          "start": 0.72,
+          "end": 1.4
+        },
+        {
+          "word": "अपने",
+          "start": 1.4,
+          "end": 1.74
+        },
+        {
+          "word": "वरदान",
+          "start": 1.74,
+          "end": 2.18
+        },
+        {
+          "word": "की",
+          "start": 2.18,
+          "end": 2.36
+        },
+        {
+          "word": "अग्नि",
+          "start": 2.36,
+          "end": 2.7
+        },
+        {
+          "word": "भड़क",
+          "start": 2.7,
+          "end": 2.98
+        },
+        {
+          "word": "उठी",
+          "start": 2.98,
+          "end": 3.28
+        },
+        {
+          "word": "और",
+          "start": 3.28,
+          "end": 3.82
+        },
+        {
+          "word": "वह",
+          "start": 3.82,
+          "end": 4.0
+        },
+        {
+          "word": "पल",
+          "start": 4.0,
+          "end": 4.22
+        },
+        {
+          "word": "भर",
+          "start": 4.22,
+          "end": 4.48
+        },
+        {
+          "word": "में",
+          "start": 4.48,
+          "end": 4.72
+        },
+        {
+          "word": "राख",
+          "start": 4.72,
+          "end": 5.0
+        },
+        {
+          "word": "हो",
+          "start": 5.0,
+          "end": 5.14
+        },
+        {
+          "word": "गया।",
+          "start": 5.14,
+          "end": 5.38
+        }
+      ]
+    },
+    {
+      "id": "scene_027",
+      "phase": "moral",
+      "narration": "भगवान शिव सुरक्षित लौटे, और इस कथा ने सिखाया कि अहंकार और लालच खुद अपना नाश करते हैं।",
+      "title_card": {
+        "title": "कथा की सीख",
+        "subtitle": "अहंकार का अंत"
+      },
+      "location_label": "ज्ञान",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "happy",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "vishnu",
+          "pose": "namaste",
+          "expression": "happy",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "sun_aura",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "अहंकार और लालच",
+        "अपना नाश"
+      ],
+      "camera": "zoom_in",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 7.1,
+      "status": "done",
+      "audio_file": "audio/scene_027.wav",
+      "audio_duration": 6.665,
+      "duration_frames": 213,
+      "word_timings": [
+        {
+          "word": "भगवान",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "word": "शिव",
+          "start": 0.56,
+          "end": 0.7
+        },
+        {
+          "word": "सुरक्षित",
+          "start": 0.7,
+          "end": 0.82
+        },
+        {
+          "word": "लौटे,",
+          "start": 0.82,
+          "end": 1.34
+        },
+        {
+          "word": "और",
+          "start": 1.34,
+          "end": 1.72
+        },
+        {
+          "word": "इस",
+          "start": 1.94,
+          "end": 2.22
+        },
+        {
+          "word": "कथा",
+          "start": 2.22,
+          "end": 2.36
+        },
+        {
+          "word": "ने",
+          "start": 2.36,
+          "end": 2.84
+        },
+        {
+          "word": "सिखाया",
+          "start": 2.84,
+          "end": 3.52
+        },
+        {
+          "word": "कि",
+          "start": 3.54,
+          "end": 3.8
+        },
+        {
+          "word": "अहंकार",
+          "start": 3.8,
+          "end": 4.42
+        },
+        {
+          "word": "और",
+          "start": 4.42,
+          "end": 4.66
+        },
+        {
+          "word": "लालच",
+          "start": 4.66,
+          "end": 5.04
+        },
+        {
+          "word": "खुद",
+          "start": 5.04,
+          "end": 5.52
+        },
+        {
+          "word": "अपना",
+          "start": 5.52,
+          "end": 5.84
+        },
+        {
+          "word": "नाश",
+          "start": 5.84,
+          "end": 6.1
+        },
+        {
+          "word": "करते",
+          "start": 6.1,
+          "end": 6.48
+        },
+        {
+          "word": "हैं।",
+          "start": 6.48,
+          "end": 6.64
+        }
+      ]
+    },
+    {
+      "id": "scene_028",
+      "phase": "outro",
+      "narration": "बिना विवेक के मिली शक्ति विनाश लाती है। अगली पौराणिक कथा के लिए कमेंट करें।",
+      "title_card": {
+        "title": "हर हर महादेव",
+        "subtitle": "अगली कथा?"
+      },
+      "location_label": "",
+      "characters": [
+        {
+          "name": "shiv",
+          "pose": "blessing",
+          "expression": "happy",
+          "glow": true,
+          "side": "left"
+        },
+        {
+          "name": "mohini",
+          "pose": "namaste",
+          "expression": "happy",
+          "glow": true,
+          "side": "right"
+        }
+      ],
+      "prop": "none",
+      "background_mood": "dawn",
+      "highlight_words": [
+        "विवेक",
+        "कमेंट करें"
+      ],
+      "camera": "zoom_out",
+      "sfx": "glow_chime",
+      "strings": false,
+      "duration": 6.1,
+      "status": "done",
+      "audio_file": "audio/scene_028.wav",
+      "audio_duration": 5.6826,
+      "duration_frames": 183,
+      "word_timings": [
+        {
+          "word": "बिना",
+          "start": 0.0,
+          "end": 0.42
+        },
+        {
+          "word": "विवेक",
+          "start": 0.42,
+          "end": 0.82
+        },
+        {
+          "word": "के",
+          "start": 0.82,
+          "end": 0.96
+        },
+        {
+          "word": "मिली",
+          "start": 0.96,
+          "end": 1.28
+        },
+        {
+          "word": "शक्ति",
+          "start": 1.28,
+          "end": 1.66
+        },
+        {
+          "word": "विनाश",
+          "start": 1.66,
+          "end": 2.24
+        },
+        {
+          "word": "लाती",
+          "start": 2.24,
+          "end": 2.6
+        },
+        {
+          "word": "है।",
+          "start": 2.6,
+          "end": 2.8
+        },
+        {
+          "word": "अगली",
+          "start": 3.34,
+          "end": 3.74
+        },
+        {
+          "word": "पौराणिक",
+          "start": 3.74,
+          "end": 4.14
+        },
+        {
+          "word": "कथा",
+          "start": 4.14,
+          "end": 4.46
+        },
+        {
+          "word": "के",
+          "start": 4.46,
+          "end": 4.66
+        },
+        {
+          "word": "लिए",
+          "start": 4.66,
+          "end": 4.86
+        },
+        {
+          "word": "कमेंट",
+          "start": 4.86,
+          "end": 5.24
+        },
+        {
+          "word": "करें।",
+          "start": 5.24,
+          "end": 5.54
+        }
+      ]
+    }
+  ],
+  "total_duration": 174.967,
+  "total_frames": 5249
+}
